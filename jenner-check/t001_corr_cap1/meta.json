@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_corr_cap1",
+  "source_file": "cap1_pratica.sas",
+  "source_blob_sha": "b78f9da5bc8bb8581e74ee904ad7a9178d461625",
+  "source_commit": "67570a162f816ef4b201dcfe659f2f650c8ff4e1",
+  "notes": "The three datalines datasets and their PROC CORR steps from cap1_pratica.sas, verbatim; the PROC REG/SCORE steps are not part of this bundle."
+}
