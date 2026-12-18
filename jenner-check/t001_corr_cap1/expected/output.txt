@@ -1,0 +1,75 @@
+                                                   The Jenner System               19:33 Friday, December 18, 2026     1
+
+                                                   The CORR Procedure
+
+                                               2  Variables:  x        y
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     x                5   260.00000   134.16408        1300   100.00000   400.00000
+                     y                5   100.00000    38.07887   500.00000    60.00000   160.00000
+
+
+                                        Pearson Correlation Coefficients, N = 5
+                                              Prob > |r| under H0: Rho=0
+
+                                                           x             y
+
+                                             x       1.00000       0.88083
+                                                                    0.0485
+
+                                             y       0.88083       1.00000
+                                                      0.0485
+                                                   The Jenner System               19:33 Friday, December 18, 2026     2
+
+                                                   The CORR Procedure
+
+                                               2  Variables:  x        y
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     x                4     6.50000     1.29099    26.00000     5.00000     8.00000
+                     y                4     2.00000     1.41421     8.00000     1.00000     4.00000
+
+
+                                        Pearson Correlation Coefficients, N = 4
+                                              Prob > |r| under H0: Rho=0
+
+                                                           x             y
+
+                                             x       1.00000      -0.91287
+                                                                    0.0871
+
+                                             y      -0.91287       1.00000
+                                                      0.0871
+                                                   The Jenner System               19:33 Friday, December 18, 2026     3
+
+                                                   The CORR Procedure
+
+                                               2  Variables:  x        y
+
+
+                                                   Simple Statistics
+
+                     Variable         N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                     x                5     2.00000     1.58114    10.00000     0.00000     4.00000
+                     y                5     2.00000     1.22474    10.00000     1.00000     4.00000
+
+
+                                        Pearson Correlation Coefficients, N = 5
+                                              Prob > |r| under H0: Rho=0
+
+                                                           x             y
+
+                                             x       1.00000      -0.90370
+                                                                    0.0354
+
+                                             y      -0.90370       1.00000
+                                                      0.0354

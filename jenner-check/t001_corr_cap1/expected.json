@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-18T19:40:00Z",
+  "_captured_run_id": "r_bf7791280b834551b611853686b98e03",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.ALIMENTORENDA has 5 observations and 2 variables.",
+    "NOTE: The data set WORK.TAXACONSUMO has 4 observations and 2 variables.",
+    "NOTE: The data set WORK.QTDPRECO has 5 observations and 2 variables.",
+    "NOTE: PROCEDURE CORR used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

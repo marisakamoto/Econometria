@@ -1,0 +1,64 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data alimentoRenda;
+5          input x y;
+6          datalines;
+12         ;
+13         run;
+
+NOTE: The data set WORK.ALIMENTORENDA has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+14         proc corr data=alimentorenda;
+15         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16
+17         data TaxaConsumo;
+18         input x y;
+19         datalines;
+24         ;
+25         run;
+
+NOTE: The data set WORK.TAXACONSUMO has 4 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26         proc corr data=TaxaConsumo;
+27         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29         data QtdPreco;
+30         input x y;
+31         datalines;
+37         ;
+38         run;
+
+NOTE: The data set WORK.QTDPRECO has 5 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+39         proc corr data=QtdPreco;
+40         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
